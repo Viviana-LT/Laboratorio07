@@ -1,0 +1,17 @@
+h1{
+    color:green;
+}
+p{
+    font-style: italic;
+}
+.titulo{color:red;text-align: center;font-size:24px;}
+.cajax{background-color: yellow; border: 2px blue; padding: 10px; margin: 15px;}
+
+.azul{
+    color: blue;
+}
+.negrita{
+    font-weight: bold;
+}
+.borde{
+    border: 3px solid red;
